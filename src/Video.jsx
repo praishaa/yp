@@ -1,4 +1,4 @@
-const VIDEO_ID = "0a26O28ohx8"; // the part after v= or youtu.be/
+const VIDEO_ID = "5HALSJufXxI"; // the part after v= or youtu.be/
 
 export default function Video() {
   return (
